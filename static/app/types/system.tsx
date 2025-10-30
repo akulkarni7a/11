@@ -259,6 +259,11 @@ export interface Broadcast {
    * Image url
    */
   mediaUrl?: string;
+  /**
+   * The region associated with the broadcast.
+   * If not set, the broadcast applies to all regions.
+   */
+  region?: string;
 }
 
 // XXX(epurkhiser): The components list can be generated using jq
